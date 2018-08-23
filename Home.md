@@ -1,1 +1,1 @@
-![Awesomo Logo in Dark Grey](final_project/app/assets/images/AwesomoLogoDarkGrey.png)
+![Awesomo Logo in Dark Grey](https://github.com/joslinchan/final_project/blob/awesomo_transition/app/assets/images/AwesomoLogoDarkGrey.png)
