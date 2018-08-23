@@ -1,0 +1,1 @@
+![Awesomo Logo in Dark Grey](final_project/app/assets/images/AwesomoLogoDarkGrey.png)
